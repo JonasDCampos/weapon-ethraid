@@ -74,11 +74,11 @@ const cs=s=>{let o=[],d=0,c='';for(const ch of s){if(ch=='(')d++;if(ch==')')d--;
 const GR=['Simples','Marcial','Exótica','Exótica Híbrida','Secundária','Longa','Pesada'];
 const TABS={cac:'Corpo-a-corpo',dist:'Distância',fogo:'Armas de fogo',var:'Variantes',prop:'Propriedades',bloc:'Blocos culturais'};
 const REDUC='Dano alternativo: o dado cai um degrau (2d8>2d6, 1d12/2d6>1d10, 1d10>1d8, 1d8/2d4>1d6, 1d6>1d4, 1d4>1). Só vale no ataque corpo-a-corpo.';
-let D,tab='cac',edit=false,sk='',sd=1,SEC='armas';const DS={},FILES={armas:'data/dados.json',armaduras:'data/armaduras.json',escudos:'data/escudos.json',classes:'data/classes.json'},SECN={armas:'⚔️ Armas',armaduras:'🛡️ Armaduras',escudos:'🔰 Escudos',classes:'📜 Classes'};
+let D,tab='cac',edit=false,sk='',sd=1,SEC='armas',mtab=0;const DS={},FILES={armas:'data/dados.json',armaduras:'data/armaduras.json',escudos:'data/escudos.json',classes:'data/classes.json',magias:'data/magias.json'},SECN={armas:'⚔️ Armas',armaduras:'🛡️ Armaduras',escudos:'🔰 Escudos',classes:'📜 Classes'};
 const LS=()=>'ethraid_draft_'+SEC,BL=()=>DS.armas?DS.armas.blocos:[];
 async function loadSec(x){if(!DS[x]){const r=await fetch(FILES[x]+'?'+Date.now());if(!r.ok)throw 0;DS[x]=await r.json()}return DS[x]}
 async function go(x){SEC=x;tab=x=='armas'?'cac':x=='classes'?'0':'itens';sk='';$('#q').value='';
-  try{await loadSec(x);if(x=='armaduras'||x=='escudos')await loadSec('armas')}catch(e){$('#app').innerHTML='Não foi possível carregar '+FILES[x]+'. Se abriu o arquivo direto do computador, use um servidor local (python -m http.server) ou o site publicado.';return}
+  try{await loadSec(x);if(x=='armaduras'||x=='escudos')await loadSec('armas');if(x=='classes')await loadSec('magias')}catch(e){$('#app').innerHTML='Não foi possível carregar '+FILES[x]+'. Se abriu o arquivo direto do computador, use um servidor local (python -m http.server) ou o site publicado.';return}
   const dr=localStorage.getItem(LS());if(dr){try{DS[x]=JSON.parse(dr)}catch(e){}}
   D=DS[x];$('#ban').hidden=!dr;history.replaceState(null,'','#'+x);render()}
 const init=()=>go(['armaduras','escudos','classes'].includes(location.hash.slice(1))?location.hash.slice(1):'armas');
@@ -155,7 +155,8 @@ document.addEventListener('click',e=>{const t=e.target;
   if(t.dataset.ac!==undefined){const c=D.classes[+t.dataset.ac];c.colunas.push({g:'',t:'Nova coluna'});c.linhas.forEach(r=>r.push('—'));dirty();render();return}
   if(t.dataset.dc){const[a,b]=t.dataset.dc.split(':').map(Number),c=D.classes[a];if(confirm('Excluir a coluna "'+c.colunas[b].t+'"?')){c.colunas.splice(b,1);c.linhas.forEach(r=>r.splice(b,1));dirty();render()}return}
   if(t.dataset.dcl!==undefined){const a=+t.dataset.dcl;if(confirm('Excluir a classe '+D.classes[a].nome+'?')){D.classes.splice(a,1);tab='0';dirty();render()}return}
-  if(t.dataset.t){tab=t.dataset.t;sk='';render();return}
+  if(t.dataset.t){tab=t.dataset.t;sk='';mtab=0;render();return}
+  if(t.dataset.mt!==undefined){mtab=+t.dataset.mt;render();return}
   if(t.dataset.s){sd=sk==t.dataset.s?-sd:1;sk=t.dataset.s;render();return}
   if(t.dataset.e!==undefined){(SEC=='armas'?editW:editG)(+t.dataset.e);return}
   if(t.dataset.x){const[k,i]=t.dataset.x.split(':');if(confirm('Excluir este item?')){D[k].splice(+i,1);dirty();render()}return}
@@ -200,7 +201,27 @@ function classTab(c,i){const g=c.colunas,hg=g.some(x=>x.g);let h;
       if(g[j].g){r1+=`<th colspan="${k-j}" class="gh">${esc(g[j].g)}</th>`;for(let m=j;m<k;m++)r2+=`<th>${esc(g[m].t)}</th>`;j=k}else{r1+=`<th rowspan="${hg?2:1}">${esc(g[j].t)}</th>`;j++}}
     h=`<div class="mu" style="margin:8px 0">${esc(c.original)} · ${esc(c.fonte)}</div><div class="w"><table class="ct"><tr>${r1}</tr>${hg?`<tr>${r2}</tr>`:''}`+
     c.linhas.map(r=>`<tr class="cl">${r.map((v,j)=>`<td class="${j==2?'ft':''}">${esc(v)}</td>`).join('')}</tr>`).join('')+'</table></div>'}
-  return h}
+  return h+spellsSection(c)}
+function spellsSection(c){
+  const M=(DS.magias&&DS.magias.magias)||[];
+  const S=M.filter(m=>m.classes.includes(c.nome));
+  if(!S.length)return'';
+  const levels=[...new Set(S.map(m=>m.nivel))].sort((a,b)=>a-b);
+  if(!levels.includes(+mtab))mtab=levels[0];
+  const lbl=l=>l==0?'Truques':l+'º nível';
+  const L=S.filter(m=>m.nivel==+mtab).sort((a,b)=>a.nome.localeCompare(b.nome,'pt'));
+  return `<h2>Magias</h2>
+  <nav>${levels.map(l=>`<button data-mt="${l}" class="${l==+mtab?'on':''}">${lbl(l)}</button>`).join('')}</nav>
+  <div class="mu" style="margin:8px 0">${L.length} magia(s) de ${lbl(+mtab).toLowerCase()}</div>
+  ${L.map(spellCard).join('')||'<p class="mu">Nenhuma magia cadastrada ainda neste nível.</p>'}`}
+function spellCard(m){
+  const meta=[['Tempo',m.tempo],['Alcance/Área',m.alcance],['Componentes',m.componentes],['Duração',m.duracao],['Escola',m.escola],['Ataque/Salvaguarda',m.ataque_salvaguarda]].filter(([,v])=>v);
+  return `<div class="card"><h3>${esc(m.nome)}</h3>
+  <div class="mu">${esc(m.fonte)}</div>
+  <div class="mu" style="margin:6px 0">${meta.map(([k,v])=>`<b>${k}:</b> ${esc(v)}`).join(' &nbsp;·&nbsp; ')}</div>
+  <p>${esc(m.descricao)}</p>
+  <div style="margin-top:8px">${m.classes.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div>
+  </div>`}
 function fitCT(){const t=document.querySelector('table.ct'),w=document.querySelector('.w');if(!t||!w)return;t.style.zoom=1;const a=t.scrollWidth,c=w.clientWidth;if(a>c)t.style.zoom=Math.max(.6,c/a*.99)}
 addEventListener('resize',fitCT);
 function newClass(){const rows=[];for(let n=1;n<=20;n++)rows.push([n+'º','+'+(2+Math.floor((n-1)/4)),'—']);
