@@ -1217,8 +1217,8 @@
   },
   {
    "nome": "Desacelerar",
-   "nome_en": "No official match found (uncertain)",
-   "fonte": "Player's Handbook",
+   "nome_en": "Wardaway",
+   "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 1,
    "tempo": "1 Ação",
    "alcance": "18 Metros",
@@ -1760,8 +1760,8 @@
   },
   {
    "nome": "Medo [C]",
-   "nome_en": "No official match found (uncertain)",
-   "fonte": "Player's Handbook",
+   "nome_en": "Cause Fear",
+   "fonte": "Xanathar's Guide to Everything",
    "nivel": 1,
    "tempo": "1 Ação",
    "alcance": "18 Metros",
