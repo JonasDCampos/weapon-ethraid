@@ -2,6 +2,7 @@
  "magias": [
   {
    "nome": "Amigos [C]",
+   "nome_en": "Friends",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -20,6 +21,7 @@
   },
   {
    "nome": "Ataque Certeiro",
+   "nome_en": "True Strike",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -39,6 +41,7 @@
   },
   {
    "nome": "Bordão Místico",
+   "nome_en": "Shillelagh",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação Bônus",
@@ -54,6 +57,7 @@
   },
   {
    "nome": "Chama Sagrada",
+   "nome_en": "Sacred Flame",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -69,6 +73,7 @@
   },
   {
    "nome": "Chicote de Espinhos",
+   "nome_en": "Thorn Whip",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -85,6 +90,7 @@
   },
   {
    "nome": "Codificar Pensamentos",
+   "nome_en": "Encode Thoughts",
    "fonte": "Guildmasters' Guide to Ravnica",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -100,6 +106,7 @@
   },
   {
    "nome": "Congelamento",
+   "nome_en": "Frostbite",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -119,6 +126,7 @@
   },
   {
    "nome": "Consertar",
+   "nome_en": "Mending",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Minuto",
@@ -138,6 +146,7 @@
   },
   {
    "nome": "Controlar Chamas",
+   "nome_en": "Control Flames",
    "fonte": "Scions of Elemental Evil",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -155,6 +164,7 @@
   },
   {
    "nome": "Criar Fogueira [C]",
+   "nome_en": "Create Bonfire",
    "fonte": "Scions of Elemental Evil",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -174,6 +184,7 @@
   },
   {
    "nome": "Druidismo",
+   "nome_en": "Druidcraft",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -189,6 +200,7 @@
   },
   {
    "nome": "Elementalismo",
+   "nome_en": "Elementalism",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -207,6 +219,7 @@
   },
   {
    "nome": "Estilhaço Mental",
+   "nome_en": "Mind Sliver",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -224,6 +237,7 @@
   },
   {
    "nome": "Explosão Arcana",
+   "nome_en": "Sorcerous Burst",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -239,6 +253,7 @@
   },
   {
    "nome": "Explosão de Espadas",
+   "nome_en": "Sword Burst",
    "fonte": "Sword Coast Adventurer's Guide",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -257,6 +272,7 @@
   },
   {
    "nome": "Fulgor Estrelar",
+   "nome_en": "Starry Wisp",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -273,6 +289,7 @@
   },
   {
    "nome": "Guarda [C]",
+   "nome_en": "Blade Ward",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -291,6 +308,7 @@
   },
   {
    "nome": "Ilusão Menor",
+   "nome_en": "Minor Illusion",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -309,6 +327,7 @@
   },
   {
    "nome": "Infestação",
+   "nome_en": "Infestation",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -327,6 +346,7 @@
   },
   {
    "nome": "Jato de Veneno",
+   "nome_en": "Poison Spray",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -346,6 +366,7 @@
   },
   {
    "nome": "Laço Relampejante",
+   "nome_en": "Lightning Lure",
    "fonte": "Sword Coast Adventurer's Guide",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -364,6 +385,7 @@
   },
   {
    "nome": "Luz",
+   "nome_en": "Light",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -383,6 +405,7 @@
   },
   {
    "nome": "Luzes Dançantes [C]",
+   "nome_en": "Dancing Lights",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -401,6 +424,7 @@
   },
   {
    "nome": "Mão Mágica",
+   "nome_en": "Mage Hand",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -420,6 +444,7 @@
   },
   {
    "nome": "Mensagem",
+   "nome_en": "Message",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -439,6 +464,7 @@
   },
   {
    "nome": "Moldar Água",
+   "nome_en": "Shape Water",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -456,6 +482,7 @@
   },
   {
    "nome": "Moldar Terra",
+   "nome_en": "Mold Earth",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -473,6 +500,7 @@
   },
   {
    "nome": "Orientação [C]",
+   "nome_en": "Guidance",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -490,6 +518,7 @@
   },
   {
    "nome": "Palavra Radiante",
+   "nome_en": "Word of Radiance",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -505,6 +534,7 @@
   },
   {
    "nome": "Palma Trovejante*",
+   "nome_en": "Thunderclap",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -525,6 +555,7 @@
   },
   {
    "nome": "Pedra Mágica*",
+   "nome_en": "Magic Stone",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 0,
    "tempo": "1 Ação Bônus",
@@ -542,6 +573,7 @@
   },
   {
    "nome": "Poupar os Moribundos*",
+   "nome_en": "Spare the Dying",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -559,6 +591,7 @@
   },
   {
    "nome": "Prestidigitação*",
+   "nome_en": "Prestidigitation",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -578,6 +611,7 @@
   },
   {
    "nome": "Produzir Chama",
+   "nome_en": "Produce Flame",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação Bônus",
@@ -593,6 +627,7 @@
   },
   {
    "nome": "Raio de Fogo",
+   "nome_en": "Fire Bolt",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -610,6 +645,7 @@
   },
   {
    "nome": "Raio de Gelo",
+   "nome_en": "Ray of Frost",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -627,6 +663,7 @@
   },
   {
    "nome": "Rajada Ácida",
+   "nome_en": "Acid Splash",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -644,6 +681,7 @@
   },
   {
    "nome": "Rajada de Vento",
+   "nome_en": "Gust",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -661,6 +699,7 @@
   },
   {
    "nome": "Rajada Mística",
+   "nome_en": "Eldritch Blast",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -676,6 +715,7 @@
   },
   {
    "nome": "Resistência [C]",
+   "nome_en": "Resistance",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -693,6 +733,7 @@
   },
   {
    "nome": "Selvageria Primitiva",
+   "nome_en": "Primal Savagery",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -708,6 +749,7 @@
   },
   {
    "nome": "Soar dos Mortos",
+   "nome_en": "Toll the Dead",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -725,6 +767,7 @@
   },
   {
    "nome": "Taumaturgia",
+   "nome_en": "Thaumaturgy",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -740,6 +783,7 @@
   },
   {
    "nome": "Toque Arrepiante",
+   "nome_en": "Chill Touch",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -757,6 +801,7 @@
   },
   {
    "nome": "Toque Chocante",
+   "nome_en": "Shocking Grasp",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -774,6 +819,7 @@
   },
   {
    "nome": "Zombaria Perversa",
+   "nome_en": "Vicious Mockery",
    "fonte": "Player's Handbook",
    "nivel": 0,
    "tempo": "1 Ação",
@@ -789,6 +835,7 @@
   },
   {
    "nome": "Absorver Elementos",
+   "nome_en": "Absorb Elements",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 1,
    "tempo": "1 Reação* (tomada quando você sofre dano de Ácido, Elétrico, Fogo, Gelo ou Trovão)",
@@ -808,6 +855,7 @@
   },
   {
    "nome": "Alarme [R]",
+   "nome_en": "Alarm",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 minuto",
@@ -825,6 +873,7 @@
   },
   {
    "nome": "Amizade com Animais",
+   "nome_en": "Animal Friendship",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -842,6 +891,7 @@
   },
   {
    "nome": "Armadilha Arcana",
+   "nome_en": "Snare",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 1,
    "tempo": "1 Minuto",
@@ -860,6 +910,7 @@
   },
   {
    "nome": "Armadura Arcana",
+   "nome_en": "Mage Armor",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -876,6 +927,7 @@
   },
   {
    "nome": "Armadura de Agathys",
+   "nome_en": "Armor of Agathys",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -891,6 +943,7 @@
   },
   {
    "nome": "Aumentar Gravidade",
+   "nome_en": "Grasping Gravity",
    "fonte": "Explorer's Guide to Wildemount",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -906,6 +959,7 @@
   },
   {
    "nome": "Bênção [C]",
+   "nome_en": "Bless",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -922,6 +976,7 @@
   },
   {
    "nome": "Bom Fruto*",
+   "nome_en": "Goodberry",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -938,6 +993,7 @@
   },
   {
    "nome": "Braços de Hadar",
+   "nome_en": "Arms of Hadar",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -953,6 +1009,7 @@
   },
   {
    "nome": "Bruxaria [C]",
+   "nome_en": "Hex",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -968,6 +1025,7 @@
   },
   {
    "nome": "Caleidoscópio",
+   "nome_en": "Color Spray",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -985,6 +1043,7 @@
   },
   {
    "nome": "Catapulta",
+   "nome_en": "Catapult",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1002,6 +1061,7 @@
   },
   {
    "nome": "Causar Ferimentos",
+   "nome_en": "Inflict Wounds",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1017,6 +1077,7 @@
   },
   {
    "nome": "Cerimônia [R]*",
+   "nome_en": "Ceremony",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 1,
    "tempo": "[R] 1 Hora",
@@ -1033,6 +1094,7 @@
   },
   {
    "nome": "Chuva de Espinhos",
+   "nome_en": "Hail of Thorns",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus* (tomada imediatamente após acertar uma criatura com um ataque A Distância)",
@@ -1048,6 +1110,7 @@
   },
   {
    "nome": "Comando",
+   "nome_en": "Command",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1065,6 +1128,7 @@
   },
   {
    "nome": "Compreender Idiomas [R]",
+   "nome_en": "Comprehend Languages",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Ação",
@@ -1083,6 +1147,7 @@
   },
   {
    "nome": "Conjurar Familiar [R]",
+   "nome_en": "Find Familiar",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Hora",
@@ -1098,6 +1163,7 @@
   },
   {
    "nome": "Criar ou Destruir Água*",
+   "nome_en": "Create or Destroy Water",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1114,6 +1180,7 @@
   },
   {
    "nome": "Curar Ferimentos",
+   "nome_en": "Cure Wounds",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1134,6 +1201,7 @@
   },
   {
    "nome": "Dedos Gélidos",
+   "nome_en": "Frost Fingers",
    "fonte": "Icewind Dale: Rime of the Frostmaiden",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1149,6 +1217,7 @@
   },
   {
    "nome": "Desacelerar",
+   "nome_en": "No official match found (uncertain)",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1167,6 +1236,7 @@
   },
   {
    "nome": "Destruição Colérica",
+   "nome_en": "Wrathful Smite",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus* (tomada imediatamente após você acertar uma criatura com uma arma Corpo-a-Corpo ou Ataque Desarmado)",
@@ -1182,6 +1252,7 @@
   },
   {
    "nome": "Destruição Flamejante",
+   "nome_en": "Searing Smite",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus* (tomada imediatamente após você acertar uma criatura com uma arma Corpo-a-Corpo ou Ataque Desarmado)",
@@ -1197,6 +1268,7 @@
   },
   {
    "nome": "Destruição Trovejante",
+   "nome_en": "Thunderous Smite",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus* (tomada imediatamente após você acertar uma criatura com uma arma Corpo-a-Corpo ou Ataque Desarmado)",
@@ -1212,6 +1284,7 @@
   },
   {
    "nome": "Detectar Bem e Mal [C]",
+   "nome_en": "Detect Evil and Good",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1228,6 +1301,7 @@
   },
   {
    "nome": "Detectar Magia [C] [R]",
+   "nome_en": "Detect Magic",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Ação",
@@ -1251,6 +1325,7 @@
   },
   {
    "nome": "Detectar Veneno e Doença [C] [R]",
+   "nome_en": "Detect Poison and Disease",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Ação",
@@ -1269,6 +1344,7 @@
   },
   {
    "nome": "Disco Flutuante [R]",
+   "nome_en": "Tenser's Floating Disk",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Ação",
@@ -1284,6 +1360,7 @@
   },
   {
    "nome": "Disfarce",
+   "nome_en": "Disguise Self",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1302,6 +1379,7 @@
   },
   {
    "nome": "Dissonância Sussurrante",
+   "nome_en": "Dissonant Whispers",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1317,6 +1395,7 @@
   },
   {
    "nome": "Duelo Compelido [C]",
+   "nome_en": "Compelled Duel",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1332,6 +1411,7 @@
   },
   {
    "nome": "Enfeitiçar Pessoa",
+   "nome_en": "Charm Person",
    "fonte": "Player's Hanbook",
    "nivel": 1,
    "tempo": "",
@@ -1351,6 +1431,7 @@
   },
   {
    "nome": "Enredar [C]",
+   "nome_en": "Entangle",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1367,6 +1448,7 @@
   },
   {
    "nome": "Escrita Ilusória [R]",
+   "nome_en": "Illusory Script",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Minuto",
@@ -1384,6 +1466,7 @@
   },
   {
    "nome": "Escudo Arcano*",
+   "nome_en": "Shield",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Reação* (que você usa após sofrer um acerto de um ataque ou ser o alvo de Misseis Mágicos)",
@@ -1400,6 +1483,7 @@
   },
   {
    "nome": "Escudo da Fé [C]*",
+   "nome_en": "Shield of Faith",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1416,6 +1500,7 @@
   },
   {
    "nome": "Faca de Gelo",
+   "nome_en": "Ice Knife",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1433,6 +1518,7 @@
   },
   {
    "nome": "Falar com Animais",
+   "nome_en": "Speak with Animals",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1451,6 +1537,7 @@
   },
   {
    "nome": "Farpas Prateadas*",
+   "nome_en": "Silvery Barbs",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "Reação* (que você toma quando uma criatura que você pode ver dentro de 18 metros é bem sucedida em um ataque, teste de atributo ou salvaguarda)",
@@ -1468,6 +1555,7 @@
   },
   {
    "nome": "Favor Divino",
+   "nome_en": "Divine Favor",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1483,6 +1571,7 @@
   },
   {
    "nome": "Fogo da Fadas [C]",
+   "nome_en": "Faerie Fire",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1500,6 +1589,7 @@
   },
   {
    "nome": "Golpe de Zéfiro",
+   "nome_en": "Zephyr Strike",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1515,6 +1605,7 @@
   },
   {
    "nome": "Golpe Enraizante [C]",
+   "nome_en": "Ensnaring Strike",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus* (que você toma imediatamente após acertar uma criatura com uma arma)",
@@ -1530,6 +1621,7 @@
   },
   {
    "nome": "Graxa",
+   "nome_en": "Grease",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1547,6 +1639,7 @@
   },
   {
    "nome": "Heroismo [C]",
+   "nome_en": "Heroism",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1563,6 +1656,7 @@
   },
   {
    "nome": "Identificar [R]*",
+   "nome_en": "Identify",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Minutos",
@@ -1580,6 +1674,7 @@
   },
   {
    "nome": "Imagem Silenciosa [C]",
+   "nome_en": "Silent Image",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1597,6 +1692,7 @@
   },
   {
    "nome": "Infusão Cáustica [C]",
+   "nome_en": "Caustic Brew",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1614,6 +1710,7 @@
   },
   {
    "nome": "Labareda da Trama",
+   "nome_en": "Spellfire Flare",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1630,6 +1727,7 @@
   },
   {
    "nome": "Mãos Flamejantes",
+   "nome_en": "Burning Hands",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1646,6 +1744,7 @@
   },
   {
    "nome": "Marca do Caçador [C]",
+   "nome_en": "Hunter's Mark",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1661,6 +1760,7 @@
   },
   {
    "nome": "Medo [C]",
+   "nome_en": "No official match found (uncertain)",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1677,6 +1777,7 @@
   },
   {
    "nome": "Mísseis Mágicos",
+   "nome_en": "Magic Missile",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1693,6 +1794,7 @@
   },
   {
    "nome": "Névoa Obscurecente [C]",
+   "nome_en": "Fog Cloud",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1711,6 +1813,7 @@
   },
   {
    "nome": "Onda Trovejante",
+   "nome_en": "Thunderwave",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1729,6 +1832,7 @@
   },
   {
    "nome": "Orbe Cromático",
+   "nome_en": "Chromatic Orb",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1745,6 +1849,7 @@
   },
   {
    "nome": "Palavra Curativa",
+   "nome_en": "Healing Word",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1760,6 +1865,7 @@
   },
   {
    "nome": "Passos Longos",
+   "nome_en": "Longstrider",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1780,6 +1886,7 @@
   },
   {
    "nome": "Perdição [C]",
+   "nome_en": "Bane",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1797,6 +1904,7 @@
   },
   {
    "nome": "Presente da Celeridade",
+   "nome_en": "Gift of Alacrity",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Minuto",
@@ -1812,6 +1920,7 @@
   },
   {
    "nome": "Proteção contra o Bem e o Mal [C]",
+   "nome_en": "Protection from Evil and Good",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1831,6 +1940,7 @@
   },
   {
    "nome": "Purificar Comida e Bebida [R]*",
+   "nome_en": "Purify Food and Drink",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R]1 Ação",
@@ -1849,6 +1959,7 @@
   },
   {
    "nome": "Queda de Pena",
+   "nome_en": "Feather Fall",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Reação* (que você toma assim que você ou uma criatura que possa ver dentro de 18 metros cai)",
@@ -1867,6 +1978,7 @@
   },
   {
    "nome": "Radio Guiado",
+   "nome_en": "Guiding Bolt",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1882,6 +1994,7 @@
   },
   {
    "nome": "Raio Adoecente",
+   "nome_en": "Ray of Sickness",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1898,6 +2011,7 @@
   },
   {
    "nome": "Raio Caótico",
+   "nome_en": "Chaos Bolt",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1913,6 +2027,7 @@
   },
   {
    "nome": "Raio de Bruxa [C]",
+   "nome_en": "Witch Bolt",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1930,6 +2045,7 @@
   },
   {
    "nome": "Recuo Acelerado [C]",
+   "nome_en": "Expeditious Retreat",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -1948,6 +2064,7 @@
   },
   {
    "nome": "Repreensão Infernal",
+   "nome_en": "Hellish Rebuke",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Reação* (que você toma logo após sofrer dano de uma criatura em até 18 metros de você)",
@@ -1963,6 +2080,7 @@
   },
   {
    "nome": "Risada Histérica [C]",
+   "nome_en": "Tasha's Hideous Laughter",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1980,6 +2098,7 @@
   },
   {
    "nome": "Ritmo Macabro [C]",
+   "nome_en": "Insidious Rhythm",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -1995,6 +2114,7 @@
   },
   {
    "nome": "Salto",
+   "nome_en": "Jump",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -2014,6 +2134,7 @@
   },
   {
    "nome": "Santuário",
+   "nome_en": "Sanctuary",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação Bônus",
@@ -2030,6 +2151,7 @@
   },
   {
    "nome": "Servo Invisível [R]",
+   "nome_en": "Unseen Servant",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "[R] 1 Ação",
@@ -2047,6 +2169,7 @@
   },
   {
    "nome": "Sono [C]",
+   "nome_en": "Sleep",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -2064,6 +2187,7 @@
   },
   {
    "nome": "Tremor",
+   "nome_en": "Earth Tremor",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -2082,6 +2206,7 @@
   },
   {
    "nome": "Vida Falsa",
+   "nome_en": "False Life",
    "fonte": "Player's Handbook",
    "nivel": 1,
    "tempo": "1 Ação",
@@ -2099,6 +2224,7 @@
   },
   {
    "nome": "Vínculo Bestial [C]",
+   "nome_en": "Beast Bond",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 1,
    "tempo": "P1 Ação",
@@ -2115,6 +2241,7 @@
   },
   {
    "nome": "Acalmar Emoções [C]",
+   "nome_en": "Calm Emotions",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2131,6 +2258,7 @@
   },
   {
    "nome": "Ajudantes Homúnculos [R]*",
+   "nome_en": "Deryan's Helpful Homunculi",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -2147,6 +2275,7 @@
   },
   {
    "nome": "Alterar-se [C]",
+   "nome_en": "Alter Self",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2164,6 +2293,7 @@
   },
   {
    "nome": "Aprimorar Habilidade [C]*",
+   "nome_en": "Enhance Ability",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2185,6 +2315,7 @@
   },
   {
    "nome": "Aprisonamento Terrestre [C]",
+   "nome_en": "Earthbind",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2203,6 +2334,7 @@
   },
   {
    "nome": "Aquecer Metal [C]",
+   "nome_en": "Heat Metal",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2220,6 +2352,7 @@
   },
   {
    "nome": "Arma Arcana",
+   "nome_en": "Magic Weapon",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -2239,6 +2372,7 @@
   },
   {
    "nome": "Arma Espiritual [C]",
+   "nome_en": "Spiritual Weapon",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -2254,6 +2388,7 @@
   },
   {
    "nome": "Armadilha de Flechas*",
+   "nome_en": "Cordon of Arrows",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2269,6 +2404,7 @@
   },
   {
    "nome": "Armadura Necrótica",
+   "nome_en": "Death Armor",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2285,6 +2421,7 @@
   },
   {
    "nome": "Arrombar",
+   "nome_en": "Knock",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2302,6 +2439,7 @@
   },
   {
    "nome": "Augúrio [R]",
+   "nome_en": "Augury",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2319,6 +2457,7 @@
   },
   {
    "nome": "Aumentar/Diminuir [C]*",
+   "nome_en": "Enlarge/Reduce",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2338,6 +2477,7 @@
   },
   {
    "nome": "Aura Arcana",
+   "nome_en": "Nystul's Magic Aura",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2353,6 +2493,7 @@
   },
   {
    "nome": "Auxilio",
+   "nome_en": "Aid",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2372,6 +2513,7 @@
   },
   {
    "nome": "Bando de Familiares [C]",
+   "nome_en": "Pack Familiar",
    "fonte": "Lost Laboratory of Kwalish",
    "nivel": 2,
    "tempo": "1 Minuto",
@@ -2388,6 +2530,7 @@
   },
   {
    "nome": "Boca Mágica [R]",
+   "nome_en": "Magic Mouth",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[C] 1 Minuto",
@@ -2405,6 +2548,7 @@
   },
   {
    "nome": "Bolha de Ar",
+   "nome_en": "Create Air Bubble",
    "fonte": "Spelljammer: Adventures in Space",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2424,6 +2568,7 @@
   },
   {
    "nome": "Bolso de Pulso [C] [R]*",
+   "nome_en": "Wristpocket",
    "fonte": "Explorer's Guide to Wildemount",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -2439,6 +2584,7 @@
   },
   {
    "nome": "Borrão [C]",
+   "nome_en": "Blur",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2456,6 +2602,7 @@
   },
   {
    "nome": "Brotar Espinhos [C]",
+   "nome_en": "Spike Growth",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2472,6 +2619,7 @@
   },
   {
    "nome": "Caminhada Cinética [C]",
+   "nome_en": "Kinetic Jaunt",
    "fonte": "Strikhaven: A Curriculum of Chaos",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -2490,6 +2638,7 @@
   },
   {
    "nome": "Campo de Duelo [R]",
+   "nome_en": "Dueling Ground",
    "fonte": "Arcana Unleashed",
    "nivel": 2,
    "tempo": "[R] 10 Minutos",
@@ -2512,6 +2661,7 @@
   },
   {
    "nome": "Casco de Tartaruga [C]",
+   "nome_en": "Tortoise Shell",
    "fonte": "D&D Beyond Drops",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2529,6 +2679,7 @@
   },
   {
    "nome": "Cegueira/Surdez",
+   "nome_en": "Blindness/Deafness",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2547,6 +2698,7 @@
   },
   {
    "nome": "Chama Abrasadora",
+   "nome_en": "Aganazzar's Scorcher",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2563,6 +2715,7 @@
   },
   {
    "nome": "Chama Contínua",
+   "nome_en": "Continual Flame",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2581,6 +2734,7 @@
   },
   {
    "nome": "Chicote Psiônico",
+   "nome_en": "Psychic Whip",
    "fonte": "Tasha's Cauldron of Everything",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2597,6 +2751,7 @@
   },
   {
    "nome": "Conexão Bestial [R]",
+   "nome_en": "Beast Sense",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -2613,6 +2768,7 @@
   },
   {
    "nome": "Conhecimento Emprestado*",
+   "nome_en": "Borrowed Knowledge",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2631,6 +2787,7 @@
   },
   {
    "nome": "Conjurar Besta [C]*",
+   "nome_en": "Summon Beast",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2647,6 +2804,7 @@
   },
   {
    "nome": "Conjurar Homúnculo [R]",
+   "nome_en": "Homunculus Servant",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Hora",
@@ -2662,6 +2820,7 @@
   },
   {
    "nome": "Conjurar Montaria",
+   "nome_en": "Find Steed",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2677,6 +2836,7 @@
   },
   {
    "nome": "Constrição Terrena",
+   "nome_en": "Earthen Grasp",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2693,6 +2853,7 @@
   },
   {
    "nome": "Coroa da Loucura [C]",
+   "nome_en": "Crown of Madness",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2711,6 +2872,7 @@
   },
   {
    "nome": "Descanse em Paz [R]",
+   "nome_en": "Gentle Repose",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -2728,6 +2890,7 @@
   },
   {
    "nome": "Destruição Brilhante [C]",
+   "nome_en": "Shining Smite",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus* (que você toma imediatamente após acertar uma criatura um com Ataque Corpo-a-Corpo com uma arma ou ataque desarmado)",
@@ -2743,6 +2906,7 @@
   },
   {
    "nome": "Detectar Pensamentos [C]",
+   "nome_en": "Detect Thoughts",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2760,6 +2924,7 @@
   },
   {
    "nome": "Distrair [C]",
+   "nome_en": "Distract",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2776,6 +2941,7 @@
   },
   {
    "nome": "Elusão Arcana [C]",
+   "nome_en": "Elminster's Elusion",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -2791,6 +2957,7 @@
   },
   {
    "nome": "Encontrar Armadilhas",
+   "nome_en": "Find Traps",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2808,6 +2975,7 @@
   },
   {
    "nome": "Escuridão [C]",
+   "nome_en": "Darkness",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2825,6 +2993,7 @@
   },
   {
    "nome": "Esfera Flamejante [C]",
+   "nome_en": "Flaming Sphere",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2842,6 +3011,7 @@
   },
   {
    "nome": "Espinho Psiônico [C]",
+   "nome_en": "Mind Spike",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2859,6 +3029,7 @@
   },
   {
    "nome": "Espirito Curativo [C]",
+   "nome_en": "Healing Spirit",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -2875,6 +3046,7 @@
   },
   {
    "nome": "Estilhaçar",
+   "nome_en": "Shatter",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2892,6 +3064,7 @@
   },
   {
    "nome": "Feixe Lunar [C]",
+   "nome_en": "Moonbeam",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2907,6 +3080,7 @@
   },
   {
    "nome": "Flecha de Ácido",
+   "nome_en": "Melf's Acid Arrow",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2922,6 +3096,7 @@
   },
   {
    "nome": "Força Fantasmagórica [C]",
+   "nome_en": "Phantasmal Force",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2939,6 +3114,7 @@
   },
   {
    "nome": "Imagem Espelhada",
+   "nome_en": "Mirror Image",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2957,6 +3133,7 @@
   },
   {
    "nome": "Imobilizar Pessoa [C]",
+   "nome_en": "Hold Person",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2977,6 +3154,7 @@
   },
   {
    "nome": "Invisibilidade [C]",
+   "nome_en": "Invisibility",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -2996,6 +3174,7 @@
   },
   {
    "nome": "Lâmina Flamejante [C]*",
+   "nome_en": "Flame Blade",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -3012,6 +3191,7 @@
   },
   {
    "nome": "Lâmina Sombria [C]",
+   "nome_en": "Shadow Blade",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bõnis",
@@ -3029,6 +3209,7 @@
   },
   {
    "nome": "Levitar [C]",
+   "nome_en": "Levitate",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3046,6 +3227,7 @@
   },
   {
    "nome": "Localizar Animais ou Plantas [R]*",
+   "nome_en": "Locate Animals or Plants",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -3063,6 +3245,7 @@
   },
   {
    "nome": "Localizar Objeto [C]",
+   "nome_en": "Locate Object",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3083,6 +3266,7 @@
   },
   {
    "nome": "Melodia Disruptiva [C]",
+   "nome_en": "Disruptive Tune",
    "fonte": "Arcana Unleashed",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3100,6 +3284,7 @@
   },
   {
    "nome": "Mensageiro Animal [R]",
+   "nome_en": "Animal Messenger",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -3117,6 +3302,7 @@
   },
   {
    "nome": "Movimento Aracnídeo [C]",
+   "nome_en": "Spider Climb",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3135,6 +3321,7 @@
   },
   {
    "nome": "Nuvem de Adagas [C]",
+   "nome_en": "Cloud of Daggers",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3153,6 +3340,7 @@
   },
   {
    "nome": "Onda Congelante",
+   "nome_en": "Rime's Binding Ice",
    "fonte": "Fizban's Treasury of Dragon",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3169,6 +3357,7 @@
   },
   {
    "nome": "Oração Curativa*",
+   "nome_en": "Prayer of Healing",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "10 Minutos",
@@ -3185,6 +3374,7 @@
   },
   {
    "nome": "Passo Nebuloso",
+   "nome_en": "Misty Step",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -3202,6 +3392,7 @@
   },
   {
    "nome": "Passos sem Pegadas [C]",
+   "nome_en": "Pass without Trace",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3218,6 +3409,7 @@
   },
   {
    "nome": "Pele de Árvore",
+   "nome_en": "Barkskin",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -3234,6 +3426,7 @@
   },
   {
    "nome": "Pirotecnia",
+   "nome_en": "Pyrotechnics",
    "fonte": "Elemental Evil Playter's Companion",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3252,6 +3445,7 @@
   },
   {
    "nome": "Proteção contra Veneno",
+   "nome_en": "Protection from Poison",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3271,6 +3465,7 @@
   },
   {
    "nome": "Raio Ardente",
+   "nome_en": "Scorching Ray",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3287,6 +3482,7 @@
   },
   {
    "nome": "Raio Enfraquecedor [C]",
+   "nome_en": "Ray of Enfeeblement",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3303,6 +3499,7 @@
   },
   {
    "nome": "Rajada de Vento [C]",
+   "nome_en": "Gust of Wind",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3321,6 +3518,7 @@
   },
   {
    "nome": "Restauração Menor",
+   "nome_en": "Lesser Restoration",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -3341,6 +3539,7 @@
   },
   {
    "nome": "Silêncio [C] [R]",
+   "nome_en": "Silence",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "[R] 1 Ação",
@@ -3358,6 +3557,7 @@
   },
   {
    "nome": "Sopro Dracônico",
+   "nome_en": "Dragon's Breath",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -3375,6 +3575,7 @@
   },
   {
    "nome": "Sugestão [C]",
+   "nome_en": "Suggestion",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3393,6 +3594,7 @@
   },
   {
    "nome": "Teia [C]",
+   "nome_en": "Web",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3410,6 +3612,7 @@
   },
   {
    "nome": "Tranca Arcana",
+   "nome_en": "Arcane Lock",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3426,6 +3629,7 @@
   },
   {
    "nome": "Truque de Corda",
+   "nome_en": "Rope Trick",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3442,6 +3646,7 @@
   },
   {
    "nome": "Ver Invisibilidade",
+   "nome_en": "See Invisibility",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3460,6 +3665,7 @@
   },
   {
    "nome": "Vigor Arcano",
+   "nome_en": "Arcane Vigor",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação Bônus",
@@ -3477,6 +3683,7 @@
   },
   {
    "nome": "Vínculo de Proteção",
+   "nome_en": "Warding Bond",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3493,6 +3700,7 @@
   },
   {
    "nome": "Visão no Escuro",
+   "nome_en": "Darkvision",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3512,6 +3720,7 @@
   },
   {
    "nome": "Zona da Verdade",
+   "nome_en": "Zone of Truth",
    "fonte": "Player's Handbook",
    "nivel": 2,
    "tempo": "1 Ação",
@@ -3529,6 +3738,7 @@
   },
   {
    "nome": "Acelerar [C]*",
+   "nome_en": "Haste",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3546,6 +3756,7 @@
   },
   {
    "nome": "Amaldiçoar [C]",
+   "nome_en": "Bestow Curse",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3563,6 +3774,7 @@
   },
   {
    "nome": "Ampliar Plantas",
+   "nome_en": "Plant Growth",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3580,6 +3792,7 @@
   },
   {
    "nome": "Andar na Água [R]",
+   "nome_en": "Water Walk",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3599,6 +3812,7 @@
   },
   {
    "nome": "Animar Mortos",
+   "nome_en": "Animate Dead",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3615,6 +3829,7 @@
   },
   {
    "nome": "Antagonizar",
+   "nome_en": "Antagonize",
    "fonte": "The Book of Many Things",
    "nivel": 3,
    "tempo": "",
@@ -3633,6 +3848,7 @@
   },
   {
    "nome": "Arma Elemental [C]",
+   "nome_en": "Elemental Weapon",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3651,6 +3867,7 @@
   },
   {
    "nome": "Aura de Vitalidade [C]",
+   "nome_en": "Aura of Vitality",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3668,6 +3885,7 @@
   },
   {
    "nome": "Bola de Fogo",
+   "nome_en": "Fireball",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3684,6 +3902,7 @@
   },
   {
    "nome": "Cercado por Inimigos [C]",
+   "nome_en": "Enemies Abound",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3702,6 +3921,7 @@
   },
   {
    "nome": "Círculo Mágico*",
+   "nome_en": "Magic Circle",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3720,6 +3940,7 @@
   },
   {
    "nome": "Clarividência [C]*",
+   "nome_en": "Clairvoyance",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3738,6 +3959,7 @@
   },
   {
    "nome": "Conjurar Animais [C]",
+   "nome_en": "Conjure Animals",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3754,6 +3976,7 @@
   },
   {
    "nome": "Conjurar Constructos [C]",
+   "nome_en": "Conjure Constructs",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 3,
    "tempo": "",
@@ -3770,6 +3993,7 @@
   },
   {
    "nome": "Conjurar Espírito Sombrio [C]",
+   "nome_en": "Summon Shadowspawn",
    "fonte": "Tasha's Cauldron of Everything",
    "nivel": 3,
    "tempo": "",
@@ -3786,6 +4010,7 @@
   },
   {
    "nome": "Conjurar Feérico",
+   "nome_en": "Summon Fey",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3804,6 +4029,7 @@
   },
   {
    "nome": "Conjurar Morto-Vivo [C]",
+   "nome_en": "Summon Undead",
    "fonte": "Tasha's Cauldron of Everything",
    "nivel": 3,
    "tempo": "",
@@ -3820,6 +4046,7 @@
   },
   {
    "nome": "Conjurar Saraivada",
+   "nome_en": "Conjure Barrage",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3835,6 +4062,7 @@
   },
   {
    "nome": "Contrafeitiço*",
+   "nome_en": "Counterspell",
    "fonte": "Player's Handbook, 2014",
    "nivel": 3,
    "tempo": "",
@@ -3852,6 +4080,7 @@
   },
   {
    "nome": "Convocar Relâmpago [C]",
+   "nome_en": "Call Lightning",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3867,6 +4096,7 @@
   },
   {
    "nome": "Criar Água e Comida*",
+   "nome_en": "Create Food and Water",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3884,6 +4114,7 @@
   },
   {
    "nome": "Destruição Cegante",
+   "nome_en": "Blinding Smite",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3899,6 +4130,7 @@
   },
   {
    "nome": "Dissipar Magia",
+   "nome_en": "Dispel Magic",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3922,6 +4154,7 @@
   },
   {
    "nome": "Enchente Astral",
+   "nome_en": "Astral Flood",
    "fonte": "D&D Beyond Drops",
    "nivel": 3,
    "tempo": "",
@@ -3941,6 +4174,7 @@
   },
   {
    "nome": "Enviar Mensagem*",
+   "nome_en": "Sending",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -3958,6 +4192,7 @@
   },
   {
    "nome": "Erupção de Terra",
+   "nome_en": "Erupting Earth",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 3,
    "tempo": "",
@@ -3975,6 +4210,7 @@
   },
   {
    "nome": "Escudo Cacofônico [C]",
+   "nome_en": "Cacophonic Shield",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 3,
    "tempo": "",
@@ -3992,6 +4228,7 @@
   },
   {
    "nome": "Falar com as Plantas",
+   "nome_en": "Speak with Plants",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4009,6 +4246,7 @@
   },
   {
    "nome": "Falar com os Mortos",
+   "nome_en": "Speak with Dead",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4026,6 +4264,7 @@
   },
   {
    "nome": "Farol da Esperança [C]",
+   "nome_en": "Beacon of Hope",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4041,6 +4280,7 @@
   },
   {
    "nome": "Fingir Morte [R]",
+   "nome_en": "Feign Death",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4059,6 +4299,7 @@
   },
   {
    "nome": "Flechas de Raio",
+   "nome_en": "Lightning Arrow",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4074,6 +4315,7 @@
   },
   {
    "nome": "Flechas Flamejantes [C]",
+   "nome_en": "Flame Arrows",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 3,
    "tempo": "",
@@ -4093,6 +4335,7 @@
   },
   {
    "nome": "Fome de Hadar [C]",
+   "nome_en": "Hunger of Hadar",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4108,6 +4351,7 @@
   },
   {
    "nome": "Forma Gasosa [C]",
+   "nome_en": "Gaseous Form",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4125,6 +4369,7 @@
   },
   {
    "nome": "Fortaleza Intelectual [C]",
+   "nome_en": "Intellect Fortress",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4144,6 +4389,7 @@
   },
   {
    "nome": "Glifo de Proteção",
+   "nome_en": "Glyph of Warding",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4162,6 +4408,7 @@
   },
   {
    "nome": "Guardiões Espirituais [C]",
+   "nome_en": "Spirit Guardians",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4177,6 +4424,7 @@
   },
   {
    "nome": "Imagem Maior [C]",
+   "nome_en": "Major Image",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4195,6 +4443,7 @@
   },
   {
    "nome": "Incutir Dúvida [C]",
+   "nome_en": "Inflict Doubt",
    "fonte": "Arcana Unleashed",
    "nivel": 3,
    "tempo": "",
@@ -4213,6 +4462,7 @@
   },
   {
    "nome": "Lança Prateada",
+   "nome_en": "Laeral's Silver Lance",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 3,
    "tempo": "",
@@ -4230,6 +4480,7 @@
   },
   {
    "nome": "Lentidão [C]",
+   "nome_en": "Slow",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4247,6 +4498,7 @@
   },
   {
    "nome": "Luz do Sol",
+   "nome_en": "Daylight",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4266,6 +4518,7 @@
   },
   {
    "nome": "Manto do Cruzado [C]",
+   "nome_en": "Crusader's Mantle",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4281,6 +4534,7 @@
   },
   {
    "nome": "Manto Espiritual [C]",
+   "nome_en": "Spirit Shroud",
    "fonte": "Tasha's Cauldron of Everything",
    "nivel": 3,
    "tempo": "",
@@ -4299,6 +4553,7 @@
   },
   {
    "nome": "Medo [C]",
+   "nome_en": "Fear",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4317,6 +4572,7 @@
   },
   {
    "nome": "Mesclar-se à Rocha [R]",
+   "nome_en": "Meld into Stone",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4334,6 +4590,7 @@
   },
   {
    "nome": "Meteoros Minúsculos [C]",
+   "nome_en": "Melf's Minute Meteors",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 3,
    "tempo": "",
@@ -4350,6 +4607,7 @@
   },
   {
    "nome": "Montaria Fantasmagórica [R]",
+   "nome_en": "Phantom Steed",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4365,6 +4623,7 @@
   },
   {
    "nome": "Nãodetecção*",
+   "nome_en": "Nondetection",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4382,6 +4641,7 @@
   },
   {
    "nome": "Nuvem Fétida [C]",
+   "nome_en": "Stinking Cloud",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4399,6 +4659,7 @@
   },
   {
    "nome": "Onda de Pulso",
+   "nome_en": "Pulse Wave",
    "fonte": "Explorer's Guide to Wildemount",
    "nivel": 3,
    "tempo": "",
@@ -4414,6 +4675,7 @@
   },
   {
    "nome": "Onda Gigante",
+   "nome_en": "Tidal Wave",
    "fonte": "Elemental Evils Player's Companion",
    "nivel": 3,
    "tempo": "",
@@ -4431,6 +4693,7 @@
   },
   {
    "nome": "Padrão Hipnótico [C]",
+   "nome_en": "Hypnotic Pattern",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4449,6 +4712,7 @@
   },
   {
    "nome": "Palavra Curativa em Massa",
+   "nome_en": "Mass Healing Word",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4465,6 +4729,7 @@
   },
   {
    "nome": "Parede de Água",
+   "nome_en": "Wall of Water",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 3,
    "tempo": "",
@@ -4482,6 +4747,7 @@
   },
   {
    "nome": "Parede de Areia [C]",
+   "nome_en": "Wall of Sand",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 3,
    "tempo": "",
@@ -4497,6 +4763,7 @@
   },
   {
    "nome": "Parede de Vento [C]",
+   "nome_en": "Wind Wall",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4513,6 +4780,7 @@
   },
   {
    "nome": "Passo Trovejante",
+   "nome_en": "Thunder Step",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 3,
    "tempo": "",
@@ -4530,6 +4798,7 @@
   },
   {
    "nome": "Passos Flamejantes [C]",
+   "nome_en": "Ashardalon's Stride",
    "fonte": "Fizban's Treasury of Dragons",
    "nivel": 3,
    "tempo": "",
@@ -4548,6 +4817,7 @@
   },
   {
    "nome": "Pequena Cabana [R]*",
+   "nome_en": "Leomund's Tiny Hut",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4564,6 +4834,7 @@
   },
   {
    "nome": "Pequeno Servo",
+   "nome_en": "Tiny Servant",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 3,
    "tempo": "",
@@ -4580,6 +4851,7 @@
   },
   {
    "nome": "Piscar",
+   "nome_en": "Blink",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4597,6 +4869,7 @@
   },
   {
    "nome": "Poliglota",
+   "nome_en": "Tongues",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4616,6 +4889,7 @@
   },
   {
    "nome": "Proteção contra Energia [C]",
+   "nome_en": "Protection from Energy",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4636,6 +4910,7 @@
   },
   {
    "nome": "Relâmpago",
+   "nome_en": "Lightning Bolt",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4652,6 +4927,7 @@
   },
   {
    "nome": "Remover Maldição*",
+   "nome_en": "Remove Curse",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4670,6 +4946,7 @@
   },
   {
    "nome": "Respirar na Água [R]",
+   "nome_en": "Water Breathing",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4689,6 +4966,7 @@
   },
   {
    "nome": "Revivificar*",
+   "nome_en": "Revivify",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4708,6 +4986,7 @@
   },
   {
    "nome": "Soneca*",
+   "nome_en": "Catnap",
    "fonte": "Arcana Unleashed",
    "nivel": 3,
    "tempo": "",
@@ -4726,6 +5005,7 @@
   },
   {
    "nome": "Tempestade de Granizo [C]",
+   "nome_en": "Sleet Storm",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4743,6 +5023,7 @@
   },
   {
    "nome": "Toque Vampírico [C]",
+   "nome_en": "Vampiric Touch",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4760,6 +5041,7 @@
   },
   {
    "nome": "Torre de Aprendiz",
+   "nome_en": "Apprentice's Tower",
    "fonte": "Lost Laboratory of Kwalish",
    "nivel": 3,
    "tempo": "",
@@ -4775,6 +5057,7 @@
   },
   {
    "nome": "Transferência Vital",
+   "nome_en": "Life Transference",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 3,
    "tempo": "",
@@ -4791,6 +5074,7 @@
   },
   {
    "nome": "Víbora Lunar",
+   "nome_en": "Sylune's Viper",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 3,
    "tempo": "",
@@ -4807,6 +5091,7 @@
   },
   {
    "nome": "Voar [C]",
+   "nome_en": "Fly",
    "fonte": "Player's Handbook",
    "nivel": 3,
    "tempo": "",
@@ -4825,6 +5110,7 @@
   },
   {
    "nome": "Assassino Fantasmagórico [C]",
+   "nome_en": "Phantasmal Killer",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4841,6 +5127,7 @@
   },
   {
    "nome": "Aura da Vida [C]",
+   "nome_en": "Aura of Life",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4857,6 +5144,7 @@
   },
   {
    "nome": "Aura de Purificação [C]",
+   "nome_en": "Aura of Purity",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4873,6 +5161,7 @@
   },
   {
    "nome": "Banimento [C]",
+   "nome_en": "Banishment",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4892,6 +5181,7 @@
   },
   {
    "nome": "Baú Secreto",
+   "nome_en": "Secret Chest",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4908,6 +5198,7 @@
   },
   {
    "nome": "Cão Leal",
+   "nome_en": "Mordenkainen's Faithful Hound",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4924,6 +5215,7 @@
   },
   {
    "nome": "Compulsão [C]",
+   "nome_en": "Compulsion",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4939,6 +5231,7 @@
   },
   {
    "nome": "Confusão [C]",
+   "nome_en": "Confusion",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4957,6 +5250,7 @@
   },
   {
    "nome": "Conjurar Aberração [C]",
+   "nome_en": "Summon Aberration",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4973,6 +5267,7 @@
   },
   {
    "nome": "Conjurar Constructo [C]",
+   "nome_en": "Summon Construct",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -4989,6 +5284,7 @@
   },
   {
    "nome": "Conjurar Elemental Inferior [C]",
+   "nome_en": "Conjure Minor Elementals",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5005,6 +5301,7 @@
   },
   {
    "nome": "Conjurar Espirito Elemental [C]",
+   "nome_en": "Summon Elemental",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5022,6 +5319,7 @@
   },
   {
    "nome": "Conjurar Montaria Superior",
+   "nome_en": "Find Greater Steed",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 4,
    "tempo": "10 Minutos",
@@ -5037,6 +5335,7 @@
   },
   {
    "nome": "Conjurar Seres da Floresta [C]",
+   "nome_en": "Conjure Woodland Beings",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5053,6 +5352,7 @@
   },
   {
    "nome": "Controlar Água [C]",
+   "nome_en": "Control Water",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5070,6 +5370,7 @@
   },
   {
    "nome": "Cratera Gravitacional",
+   "nome_en": "Gravity Fissure",
    "fonte": "Explorer's Guide to Wildemount",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5085,6 +5386,7 @@
   },
   {
    "nome": "Destruição Atordoante",
+   "nome_en": "Staggering Smite",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação Bônus* (qual você toma imediatamente após acertar uma criatura com um ataque corpo-a-corpo ou ataque desarmado)",
@@ -5100,6 +5402,7 @@
   },
   {
    "nome": "Distorcer Distância [C]",
+   "nome_en": "Distorted Distance",
    "fonte": "Arcana Unleashed",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5118,6 +5421,7 @@
   },
   {
    "nome": "Divinação [R]",
+   "nome_en": "Divination",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "[R] 1 Ação",
@@ -5135,6 +5439,7 @@
   },
   {
    "nome": "Dominar Besta [C]",
+   "nome_en": "Dominate Beast",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5152,6 +5457,7 @@
   },
   {
    "nome": "Encantar Monstro",
+   "nome_en": "Charm Monster",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5171,6 +5477,7 @@
   },
   {
    "nome": "Escudo de Fogo",
+   "nome_en": "Fire Shield",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5188,6 +5495,7 @@
   },
   {
    "nome": "Esfera de Água [C]",
+   "nome_en": "Watery Sphere",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5205,6 +5513,7 @@
   },
   {
    "nome": "Esfera Resiliente [C]",
+   "nome_en": "Otiluke's Resilient Sphere",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5221,6 +5530,7 @@
   },
   {
    "nome": "Esfera Tempestuosa [C]",
+   "nome_en": "Storm Sphere",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5237,6 +5547,7 @@
   },
   {
    "nome": "Esfera Vitriólica",
+   "nome_en": "Vitriolic Sphere",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5253,6 +5564,7 @@
   },
   {
    "nome": "Espirito da Morte [C]",
+   "nome_en": "Spirit of Death",
    "fonte": "The Book of Many Things",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5270,6 +5582,7 @@
   },
   {
    "nome": "Explosão Supurenta",
+   "nome_en": "Festering Blast",
    "fonte": "Arcana Unleashed",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5288,6 +5601,7 @@
   },
   {
    "nome": "Fabricar",
+   "nome_en": "Fabricate",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "10 Minutos",
@@ -5304,6 +5618,7 @@
   },
   {
    "nome": "Fonte Lunar [C]",
+   "nome_en": "Fount of Moonlight",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5320,6 +5635,7 @@
   },
   {
    "nome": "Guardião da Fé",
+   "nome_en": "Guardian of Faith",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5335,6 +5651,7 @@
   },
   {
    "nome": "Guardião da Natureza [C]",
+   "nome_en": "Guardian of Nature",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 4,
    "tempo": "1 Ação Bônus",
@@ -5351,6 +5668,7 @@
   },
   {
    "nome": "Inseto Gigante [C]",
+   "nome_en": "Giant Insect",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5366,6 +5684,7 @@
   },
   {
    "nome": "Invisibilidade Superior [C]",
+   "nome_en": "Greater Invisibility",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5383,6 +5702,7 @@
   },
   {
    "nome": "Lança Psiquica",
+   "nome_en": "Psychic Lance",
    "fonte": "Fizban's Treasury of Dragons",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5401,6 +5721,7 @@
   },
   {
    "nome": "Liberdade de Movimento",
+   "nome_en": "Freedom of Movement",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5420,6 +5741,7 @@
   },
   {
    "nome": "Localizar Criatura [C]",
+   "nome_en": "Locate Creature",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5440,6 +5762,7 @@
   },
   {
    "nome": "Maldição Elemental [C]",
+   "nome_en": "Elemental Bane",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5458,6 +5781,7 @@
   },
   {
    "nome": "Malogro",
+   "nome_en": "Blight",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5476,6 +5800,7 @@
   },
   {
    "nome": "Maré de Destruição [C]",
+   "nome_en": "Doomtide",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5493,6 +5818,7 @@
   },
   {
    "nome": "Mensageiro Veloz",
+   "nome_en": "Galder's Speedy Courier",
    "fonte": "Lost Laboratory of Kwalish",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5509,6 +5835,7 @@
   },
   {
    "nome": "Moldar Pedra",
+   "nome_en": "Stone Shape",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5527,6 +5854,7 @@
   },
   {
    "nome": "Olho Arcano [C]",
+   "nome_en": "Arcane Eye",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5543,6 +5871,7 @@
   },
   {
    "nome": "Parede de Fogo [C]",
+   "nome_en": "Wall of Fire",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5560,6 +5889,7 @@
   },
   {
    "nome": "Pele de Pedra [C]",
+   "nome_en": "Stoneskin",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5578,6 +5908,7 @@
   },
   {
    "nome": "Polimorfia [C]",
+   "nome_en": "Polymorph",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5596,6 +5927,7 @@
   },
   {
    "nome": "Porta Dimensional",
+   "nome_en": "Dimension Door",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5614,6 +5946,7 @@
   },
   {
    "nome": "Proteção contra a Morte",
+   "nome_en": "Death Ward",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5630,6 +5963,7 @@
   },
   {
    "nome": "Radiação Enjoativa [C]",
+   "nome_en": "Sickening Radiance",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5647,6 +5981,7 @@
   },
   {
    "nome": "Retaliação",
+   "nome_en": "Backlash",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 4,
    "tempo": "1 Reação* (que você toma logo após sofrer dano)",
@@ -5665,6 +6000,7 @@
   },
   {
    "nome": "Santuário Privado",
+   "nome_en": "Mordenkainen's Private Sanctum",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "10 Minutos",
@@ -5681,6 +6017,7 @@
   },
   {
    "nome": "Selar Portal",
+   "nome_en": "Seal Portal",
    "fonte": "Planescape: Adventures in the Multiverse",
    "nivel": 4,
    "tempo": "1 Minuto",
@@ -5698,6 +6035,7 @@
   },
   {
    "nome": "Sombra de Agitação [C]",
+   "nome_en": "Shadow of Moil",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5713,6 +6051,7 @@
   },
   {
    "nome": "Tempestade de Fogo Arcano",
+   "nome_en": "Spellfire Storm",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5729,6 +6068,7 @@
   },
   {
    "nome": "Tempestade de Gelo",
+   "nome_en": "Ice Storm",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5746,6 +6086,7 @@
   },
   {
    "nome": "Tentáculos Negros [C]",
+   "nome_en": "Evard's Black Tentacles",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5761,6 +6102,7 @@
   },
   {
    "nome": "Terreno Alucinatório",
+   "nome_en": "Hallucinatory Terrain",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "10 Minutos",
@@ -5779,6 +6121,7 @@
   },
   {
    "nome": "Vinha Agarradora [C]",
+   "nome_en": "Grasping Vine",
    "fonte": "Player's Handbook",
    "nivel": 4,
    "tempo": "1 Ação Bônus",
@@ -5795,6 +6138,7 @@
   },
   {
    "nome": "Zona Cordial",
+   "nome_en": "Zone of Amicability",
    "fonte": "Arcana Unleashed",
    "nivel": 4,
    "tempo": "1 Ação",
@@ -5811,6 +6155,7 @@
   },
   {
    "nome": "Amanhecer [C]",
+   "nome_en": "Dawn",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5827,6 +6172,7 @@
   },
   {
    "nome": "Animar Objetos [C]",
+   "nome_en": "Animate Objects",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5845,6 +6191,7 @@
   },
   {
    "nome": "Arma sagrada [C]",
+   "nome_en": "Holy Weapon",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 5,
    "tempo": "1 Ação Bônus",
@@ -5861,6 +6208,7 @@
   },
   {
    "nome": "Círculo do Poder [C]",
+   "nome_en": "Circle of Power",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5879,6 +6227,7 @@
   },
   {
    "nome": "Comunhão [R]",
+   "nome_en": "Commune",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "[R] 1 Ação",
@@ -5894,6 +6243,7 @@
   },
   {
    "nome": "Comunhão com a Natureza [R]",
+   "nome_en": "Commune with Nature",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "[R] 1 Ação",
@@ -5910,6 +6260,7 @@
   },
   {
    "nome": "Cone Congelante",
+   "nome_en": "Cone of Cold",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5927,6 +6278,7 @@
   },
   {
    "nome": "Conjurar Elemental [C]",
+   "nome_en": "Conjure Elemental",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5943,6 +6295,7 @@
   },
   {
    "nome": "Conjurar Voleio",
+   "nome_en": "Conjure Volley",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5958,6 +6311,7 @@
   },
   {
    "nome": "Consagrar",
+   "nome_en": "Hallow",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "24 Horas",
@@ -5973,6 +6327,7 @@
   },
   {
    "nome": "Contágio",
+   "nome_en": "Contagion",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -5989,6 +6344,7 @@
   },
   {
    "nome": "Contatar Outro Plano [R]",
+   "nome_en": "Contact Other Plane",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "[R] 1 Minuto",
@@ -6005,6 +6361,7 @@
   },
   {
    "nome": "Controlar Ventos [C]",
+   "nome_en": "Control Winds",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6022,6 +6379,7 @@
   },
   {
    "nome": "Criação",
+   "nome_en": "Creation",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Minuto",
@@ -6039,6 +6397,7 @@
   },
   {
    "nome": "Curar Ferimentos em Massa",
+   "nome_en": "Mass Cure Wounds",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6056,6 +6415,7 @@
   },
   {
    "nome": "Danse Macabre [C]",
+   "nome_en": "Danse Macabre",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6072,6 +6432,7 @@
   },
   {
    "nome": "Desconjurar o Bom e o Mal [C]",
+   "nome_en": "Dispel Evil and Good",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6088,6 +6449,7 @@
   },
   {
    "nome": "Despertar",
+   "nome_en": "Awaken",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "8 Horas",
@@ -6104,6 +6466,7 @@
   },
   {
    "nome": "Destruição Banidora [C]",
+   "nome_en": "Banishing Smite",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação Bônus* (a qual você toma imediatamente após acertar uma criatura com um ataque corpo-a-corpo ou um ataque desarmado)",
@@ -6119,6 +6482,7 @@
   },
   {
    "nome": "Dominar Pessoa [C]",
+   "nome_en": "Dominate Person",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6136,6 +6500,7 @@
   },
   {
    "nome": "Enchente de Energia Negativa",
+   "nome_en": "Negative Energy Flood",
    "fonte": "Arcana Unleashed",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6152,6 +6517,7 @@
   },
   {
    "nome": "Enervação [C]",
+   "nome_en": "Enervation",
    "fonte": "Arcana Unleashed",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6169,6 +6535,7 @@
   },
   {
    "nome": "Enganar [C]",
+   "nome_en": "Seeming",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6186,6 +6553,7 @@
   },
   {
    "nome": "Esfera Antivida [C]",
+   "nome_en": "Antilife Shell",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6201,6 +6569,7 @@
   },
   {
    "nome": "Golpe Flamejante",
+   "nome_en": "Flame Strike",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6216,6 +6585,7 @@
   },
   {
    "nome": "Imobilizar Monstro [C]",
+   "nome_en": "Hold Monster",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6234,6 +6604,7 @@
   },
   {
    "nome": "Imolação [C]",
+   "nome_en": "Immolation",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6250,6 +6621,7 @@
   },
   {
    "nome": "Lendas e Histórias",
+   "nome_en": "Legend Lore",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "10 Minutos",
@@ -6267,6 +6639,7 @@
   },
   {
    "nome": "Lucubração",
+   "nome_en": "Mordenkainen's Lucubration",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6282,6 +6655,7 @@
   },
   {
    "nome": "Manto Lunar [C]",
+   "nome_en": "Alustriel's Mooncloak",
    "fonte": "Forgotten Realms: Heroes of Faerûn",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6300,6 +6674,7 @@
   },
   {
    "nome": "Mão Arcana [C]",
+   "nome_en": "Bigby's Hand",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6317,6 +6692,7 @@
   },
   {
    "nome": "Missão",
+   "nome_en": "Geas",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6336,6 +6712,7 @@
   },
   {
    "nome": "Modificar Memória [C]",
+   "nome_en": "Modify Memory",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6352,6 +6729,7 @@
   },
   {
    "nome": "Nuvem Mortífera [C]",
+   "nome_en": "Cloudkill",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6368,6 +6746,7 @@
   },
   {
    "nome": "Onda Destrutiva",
+   "nome_en": "Destructive Wave",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6383,6 +6762,7 @@
   },
   {
    "nome": "Passagem",
+   "nome_en": "Passwall",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6398,6 +6778,7 @@
   },
   {
    "nome": "Passo Longo [C]",
+   "nome_en": "Far Step",
    "fonte": "Xanathar's Guide to Everything",
    "nivel": 5,
    "tempo": "1 Ação Bônus",
@@ -6415,6 +6796,7 @@
   },
   {
    "nome": "Praga de Insetos [C]",
+   "nome_en": "Insect Plague",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6432,6 +6814,7 @@
   },
   {
    "nome": "Prisão Planar",
+   "nome_en": "Planar Binding",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Hora",
@@ -6450,6 +6833,7 @@
   },
   {
    "nome": "Redemoinho [C]",
+   "nome_en": "Maelstrom",
    "fonte": "Elemental Evil Player's Companion",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6465,6 +6849,7 @@
   },
   {
    "nome": "Restauração Superior",
+   "nome_en": "Greater Restoration",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6485,6 +6870,7 @@
   },
   {
    "nome": "Sonho",
+   "nome_en": "Dream",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Minuto",
@@ -6502,6 +6888,7 @@
   },
   {
    "nome": "Tempestade Radiante [C]",
+   "nome_en": "Jallarzi's Storm of Radiance",
    "fonte": "Player's Handbook",
    "nivel": 5,
    "tempo": "1 Ação",
@@ -6518,6 +6905,7 @@
   },
   {
    "nome": "Terra Sepulcral [C]",
+   "nome_en": "Grave Ground",
    "fonte": "Arcana Unleashed",
    "nivel": 5,
    "tempo": "1 Ação",
