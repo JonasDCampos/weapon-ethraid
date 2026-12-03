@@ -74,14 +74,14 @@ const cs=s=>{let o=[],d=0,c='';for(const ch of s){if(ch=='(')d++;if(ch==')')d--;
 const GR=['Simples','Marcial','Exótica','Exótica Híbrida','Secundária','Longa','Pesada'];
 const TABS={cac:'Corpo-a-corpo',dist:'Distância',fogo:'Armas de fogo',var:'Variantes',prop:'Propriedades',bloc:'Blocos culturais'};
 const REDUC='Dano alternativo: o dado cai um degrau (2d8>2d6, 1d12/2d6>1d10, 1d10>1d8, 1d8/2d4>1d6, 1d6>1d4, 1d4>1). Só vale no ataque corpo-a-corpo.';
-let D,tab='cac',edit=false,sk='',sd=1,SEC='armas',mtab=0;const DS={},FILES={armas:'data/dados.json',armaduras:'data/armaduras.json',escudos:'data/escudos.json',classes:'data/classes.json',magias:'data/magias.json'},SECN={armas:'⚔️ Armas',armaduras:'🛡️ Armaduras',escudos:'🔰 Escudos',classes:'📜 Classes'};
+let D,tab='cac',edit=false,sk='',sd=1,SEC='armas',mtab=0;const DS={},FILES={armas:'data/dados.json',armaduras:'data/armaduras.json',escudos:'data/escudos.json',classes:'data/classes.json',magias:'data/magias.json',manufatura:'data/manufatura.json'},SECN={armas:'⚔️ Armas',armaduras:'🛡️ Armaduras',escudos:'🔰 Escudos',classes:'📜 Classes',manufatura:'🔨 Manufatura'};
 const LS=()=>'ethraid_draft_'+SEC,BL=()=>DS.armas?DS.armas.blocos:[];
 async function loadSec(x){if(!DS[x]){const r=await fetch(FILES[x]+'?'+Date.now());if(!r.ok)throw 0;DS[x]=await r.json()}return DS[x]}
-async function go(x){SEC=x;tab=x=='armas'?'cac':x=='classes'?'0':'itens';sk='';$('#q').value='';
+async function go(x){SEC=x;tab=x=='armas'?'cac':x=='classes'?'0':x=='manufatura'?'criaturas':'itens';sk='';$('#q').value='';
   try{await loadSec(x);if(x=='armaduras'||x=='escudos')await loadSec('armas');if(x=='classes')await loadSec('magias')}catch(e){$('#app').innerHTML='Não foi possível carregar '+FILES[x]+'. Se abriu o arquivo direto do computador, use um servidor local (python -m http.server) ou o site publicado.';return}
   const dr=localStorage.getItem(LS());if(dr){try{DS[x]=JSON.parse(dr)}catch(e){}}
   D=DS[x];$('#ban').hidden=!dr;history.replaceState(null,'','#'+x);render()}
-const init=()=>go(['armaduras','escudos','classes'].includes(location.hash.slice(1))?location.hash.slice(1):'armas');
+const init=()=>go(['armaduras','escudos','classes','manufatura'].includes(location.hash.slice(1))?location.hash.slice(1):'armas');
 const dirty=()=>{localStorage.setItem(LS(),JSON.stringify(D));$('#ban').hidden=false};
 /* tooltips */
 function prop(raw,w){const k=N(raw);let b=null,bl=0;
@@ -109,6 +109,11 @@ function render(){
   if(SEC=='classes'){const cl=D.classes;if(!cl[+tab])tab='0';
     $('#nav').innerHTML=cl.map((c,i)=>`<button data-t="${i}" class="${i==tab?'on':''}">${esc(c.nome)}</button>`).join('');
     $('#fg').hidden=$('#fo').hidden=true;$('#app').innerHTML=classTab(cl[+tab],+tab);fitCT();$('#em').checked=edit;document.body.classList.toggle('edit',edit);return}
+  if(SEC=='manufatura'){const MT={criaturas:'Criaturas',partes:'Partes'};if(!MT[tab])tab='criaturas';
+    $('#nav').innerHTML=Object.entries(MT).map(([k,v])=>`<button data-t="${k}" class="${k==tab?'on':''}">${v}</button>`).join('');
+    $('#fo').hidden=true;$('#fg').hidden=tab!='criaturas';
+    if(tab=='criaturas')fill('#fg','Todas as espécies',[...new Set(D.criaturas.map(c=>c.especie.replace(/\s*\(.*\)|\s+X$/g,'')))].sort((a,b)=>a.localeCompare(b,'pt')));
+    $('#app').innerHTML=manu(N($('#q').value));$('#em').checked=edit;document.body.classList.toggle('edit',edit);return}
   const T=SEC=='armas'?TABS:{itens:SEC=='armaduras'?'Armaduras':'Escudos',prop:'Propriedades'};
   $('#nav').innerHTML=Object.entries(T).map(([k,v])=>`<button data-t="${k}" class="${k==tab?'on':''}">${v}</button>`).join('');
   const q=N($('#q').value),isW=SEC=='armas'&&['cac','dist','fogo'].includes(tab),isG=tab=='itens';
@@ -149,6 +154,24 @@ function lists(q){
       :`<div class="card"><h3>${esc(x.nome)}${x.nivel?` <small class="mu">(${esc(x.nivel)})</small>`:''}</h3><p>${esc(x.desc)}</p></div>`).join('')+(edit?`<button data-a="${key}">+ Adicionar</button>`:'')};
   if(tab=='bloc')return sec('Blocos culturais','blocos',D.blocos);
   return sec('Propriedades','propriedades',D.propriedades)+(SEC!='armas'?'':sec('Propriedades especiais (campo "Especial" de cada arma — o nome é o da arma)','especiais',D.especiais||[]))}
+/* manufatura */
+const nz=x=>N(x).replace(/s$/,''),ARR=['partes','tipos'];
+const pinfo=n=>(D.partes||[]).find(r=>r.partes.some(p=>nz(p)==nz(n)));
+const pchip=n=>{const r=pinfo(n);return`<span class="chip"${r?tipA({n:n,d:'Coleta: '+r.dificuldade+'\nUsos: '+r.tipos.join(', ')}):''}>${esc(n)}</span>`};
+const dchip=d=>`<span class="chip">${esc(d)}</span>`;
+function manu(q){
+  const tx=D.textos[tab],intro=edit?`<div class="card"><h3>${esc(tx.titulo)}</h3><textarea rows="${tab=='partes'?9:3}" style="width:100%" data-n="${tab}">${esc(tx.desc)}</textarea></div>`:`<div class="card"><h3>${esc(tx.titulo)}</h3><p>${esc(tx.desc)}</p></div>`;
+  const inp=(k,i,f,v)=>`<input data-m="${k}" data-i="${i}" data-f="${f}" value="${esc(v)}" style="width:100%">`,del=(k,i)=>`<td><button data-x="${k}:${i}" title="Excluir">🗑</button></td>`;
+  if(tab=='criaturas'){const g=$('#fg').value;
+    const L=D.criaturas.map((c,i)=>({c,i})).filter(({c})=>(!g||N(c.especie).startsWith(N(g)))&&(!q||N([c.nome,c.partes,c.elemento,c.atributo,c.especie].flat().join(' ')).includes(q)));
+    return intro+`<div class="mu" style="margin:4px 0">${L.length} criatura(s) · passe o mouse numa parte para ver a dificuldade de coleta e os usos</div><div class="w"><table><tr><th>Monstro</th><th>Parte</th><th>Elemento</th><th>Atributo</th><th>Espécie</th>${edit?'<th></th>':''}</tr>`+
+    L.map(({c,i})=>edit?`<tr><td>${inp('criaturas',i,'nome',c.nome)}</td><td>${inp('criaturas',i,'partes',c.partes.join(', '))}</td><td>${inp('criaturas',i,'elemento',c.elemento)}</td><td>${inp('criaturas',i,'atributo',c.atributo)}</td><td>${inp('criaturas',i,'especie',c.especie)}</td>${del('criaturas',i)}</tr>`
+      :`<tr><td class="n">${esc(c.nome)}</td><td>${c.partes.map(pchip).join('')}</td><td>${esc(c.elemento)}</td><td>${esc(c.atributo)}</td><td>${esc(c.especie)}</td></tr>`).join('')+'</table></div>'}
+  const L=D.partes.map((r,i)=>({r,i})).filter(({r})=>!q||N([r.partes,r.dificuldade,r.tipos].flat().join(' ')).includes(q));
+  return intro+`<div class="mu" style="margin:4px 0">${L.length} linha(s)</div><div class="w"><table><tr><th>Partes</th><th>Dificuldade</th><th>Tipo de item</th>${edit?'<th></th>':''}</tr>`+
+  L.map(({r,i})=>edit?`<tr><td>${inp('partes',i,'partes',r.partes.join(', '))}</td><td>${inp('partes',i,'dificuldade',r.dificuldade)}</td><td>${inp('partes',i,'tipos',r.tipos.join(', '))}</td>${del('partes',i)}</tr>`
+    :`<tr><td class="n">${esc(r.partes.join(', '))}</td><td>${dchip(r.dificuldade)}</td><td>${r.tipos.map(t=>`<span class="chip">${esc(t)}</span>`).join('')}</td></tr>`).join('')+'</table></div>'}
+function newM(){const k=tab=='partes'?'partes':'criaturas';D[k].push(k=='partes'?{partes:['Nova parte'],dificuldade:'Fácil',tipos:[]}:{nome:'Nova criatura',partes:[],elemento:'Nenhum',atributo:'',especie:''});dirty();render()}
 /* eventos */
 document.addEventListener('click',e=>{const t=e.target;
   if(t.dataset.sec){go(t.dataset.sec);return}
@@ -163,11 +186,11 @@ document.addEventListener('click',e=>{const t=e.target;
   if(t.dataset.a){D[t.dataset.a]=D[t.dataset.a]||[];D[t.dataset.a].push({nome:'Novo',desc:'',...(t.dataset.a=='blocos'?{nivel:'Secundários'}:{})});dirty();render();return}
   const r=t.closest('tr.r');if(r&&!t.closest('button')){const d=r.nextElementSibling;d.hidden=!d.hidden}});
 document.addEventListener('input',e=>{const t=e.target;
-  if(t.dataset.c!==undefined){const c=D.classes[+t.dataset.c];if(t.dataset.r!==undefined)c.linhas[+t.dataset.r][+t.dataset.j]=t.value;else if(t.dataset.f)c.colunas[+t.dataset.j][t.dataset.f]=t.value;else c[t.dataset.k]=t.value;dirty();return}if(t.dataset.l){D[t.dataset.l][+t.dataset.i][t.dataset.f]=t.value;dirty()}});
+  if(t.dataset.c!==undefined){const c=D.classes[+t.dataset.c];if(t.dataset.r!==undefined)c.linhas[+t.dataset.r][+t.dataset.j]=t.value;else if(t.dataset.f)c.colunas[+t.dataset.j][t.dataset.f]=t.value;else c[t.dataset.k]=t.value;dirty();return}if(t.dataset.m){D[t.dataset.m][+t.dataset.i][t.dataset.f]=ARR.includes(t.dataset.f)?cs(t.value):t.value;dirty();return}if(t.dataset.n){D.textos[t.dataset.n].desc=t.value;dirty();return}if(t.dataset.l){D[t.dataset.l][+t.dataset.i][t.dataset.f]=t.value;dirty()}});
 ['q','fg','fo'].forEach(i=>$('#'+i).addEventListener('input',render));
 $('#em').onchange=e=>{edit=e.target.checked;render()};
 $('#bd').onclick=()=>{if(confirm('Descartar suas alterações locais e voltar à versão publicada?')){localStorage.removeItem(LS());delete DS[SEC];go(SEC)}};
-$('#bn').onclick=()=>SEC=='armas'?editW(-1):SEC=='classes'?newClass():editG(-1);
+$('#bn').onclick=()=>SEC=='armas'?editW(-1):SEC=='classes'?newClass():SEC=='manufatura'?newM():editG(-1);
 $('#bj').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(D,null,1)],{type:'application/json'}));a.download=FILES[SEC].split('/')[1];a.click()};
 /* editor de arma */
 function editW(i){const n=i<0,a=n?{nome:'',cat:tab=='cac'||tab=='dist'||tab=='fogo'?tab:'cac',grupo:'Simples',dano:'',custo:'',peso:'',props:[],origem:[],sub:'',nova:false,alt:[],variantes:[],desc:''}:D.armas[i],d=a.distancia||{dano:'',props:[]};
