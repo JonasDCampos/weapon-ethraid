@@ -5,8 +5,8 @@
    "desc": "Aqui haverá tabelas estabelecendo o que cada criatura oferece em questão de partes, além da classificação das partes oferecidas pela criatura em questão."
   },
   "partes": {
-   "titulo": "2.4 - Partes",
-   "desc": "Aqui é listado para o que cada parte de criatura é utilizado em relação a manufatura, independente de que criatura tenha vindo a parte. Aqui haverá a tabela que determinará a dificuldade de uma determinada parte em sua coleta, que deve ser usado em consideração na tabela de dificuldade de coleta, além de apontar para que tipo de manufaturas aquela parte pode ser usada."
+   "titulo": "Partes",
+   "desc": "Aqui é listado para o que cada parte de criatura é utilizado em relação a manufatura, independente de que criatura tenha vindo a parte."
   }
  },
  "criaturas": [
