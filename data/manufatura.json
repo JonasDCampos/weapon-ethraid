@@ -1,0 +1,1445 @@
+{
+ "textos": {
+  "criaturas": {
+   "titulo": "Criaturas",
+   "desc": "Aqui haverá tabelas estabelecendo o que cada criatura oferece em questão de partes, além da classificação das partes oferecidas pela criatura em questão."
+  },
+  "partes": {
+   "titulo": "2.4 - Partes",
+   "desc": "Aqui é listado para o que cada parte de criatura é utilizado em relação a manufatura, independente de que criatura tenha vindo a parte. Aqui haverá a tabela que determinará a dificuldade de uma determinada parte em sua coleta, que deve ser usado em consideração na tabela de dificuldade de coleta, além de apontar para que tipo de manufaturas aquela parte pode ser usada.\n\nDeve ser lembrado que ao coletar partes de uma criatura, a quantia de partes é determinada pelo tamanho da criatura e pela criatura especificamente. A \"parte\" na real é um valor simbólico, na verdade esta parte pode ser tanto uma unidade singular da parte da criatura ou um punhado de partes. Por exemplo: Se você tiver sucesso retirando penas de um aarakocra, você irá receber uma Pena. Isto não significa que você possui uma única pena singular, mas sim um punhado de penas. Isso vale para partes de criaturas minúsculas, pequenas e médias, no entanto criaturas grandes, enormes, imensas e colossais darão valores superiores de partes. Criaturas grandes darão 2 partes, enormes 3, imensas 4 e colossais 5 ou mais, a depender do Mestre. Isso não necessariamente significa que você coletou três olhos de uma criatura que possui um único olho, significa que o olho da criatura é tão grande que pode ser dividido em três porções, para ser usados em manufaturas diferentes."
+  }
+ },
+ "criaturas": [
+  {
+   "nome": "Aarakocra",
+   "partes": [
+    "Pena"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Aboleth",
+   "partes": [
+    "Olho",
+    "Tentáculo",
+    "Icor"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Inteligência",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Anjo",
+   "partes": [
+    "Pena",
+    "Coração",
+    "Osso"
+   ],
+   "elemento": "Radiante",
+   "atributo": "Sabedoria",
+   "especie": "Celestial"
+  },
+  {
+   "nome": "Ankheg",
+   "partes": [
+    "Mandíbula",
+    "Quitina"
+   ],
+   "elemento": "Ácido",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Azer",
+   "partes": [
+    "Crânio",
+    "Essência Elemental",
+    "Metal"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Força",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Banshee",
+   "partes": [
+    "Ectoplasma"
+   ],
+   "elemento": "Necrótico, Trovejante",
+   "atributo": "Sabedoria",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Basilisco",
+   "partes": [
+    "Esôfago",
+    "Olhos",
+    "Estomago"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Behir",
+   "partes": [
+    "Glândula",
+    "Escama",
+    "Chifre",
+    "Coração",
+    "Garras"
+   ],
+   "elemento": "Eletricidade",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Bugurso",
+   "partes": [
+    "Pele"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Bulette",
+   "partes": [
+    "Garras",
+    "Carapaça"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Bullywug",
+   "partes": [
+    "Língua"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Cambionte",
+   "partes": [
+    "Chifres"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Carisma",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Caniçais",
+   "partes": [
+    "Língua",
+    "Estomago",
+    "Mandíbula"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Constituição",
+   "especie": "Morto Vivo"
+  },
+  {
+   "nome": "Cão Infernal",
+   "partes": [
+    "Glândula",
+    "Esôfago",
+    "Olho",
+    "Fumaça"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Força",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Cavaleiro Da Morte",
+   "partes": [
+    "Crânio",
+    "Elmo",
+    "Arma",
+    "Osso"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Carisma",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Chuul",
+   "partes": [
+    "Tentáculos",
+    "Quitina",
+    "Pinça"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Ciclope",
+   "partes": [
+    "Olho",
+    "Glândula"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Gigante"
+  },
+  {
+   "nome": "Cocatrice",
+   "partes": [
+    "Crânio",
+    "Glândula"
+   ],
+   "elemento": "Energia",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Colosso Umbroso",
+   "partes": [
+    "Mandíbula",
+    "Estomago",
+    "Olhos",
+    "Carapaça"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Couatl",
+   "partes": [
+    "Penas",
+    "Presas"
+   ],
+   "elemento": "Radiante, Veneno",
+   "atributo": "Carisma, Inteligência",
+   "especie": "Celestial"
+  },
+  {
+   "nome": "Crânio Flamejante",
+   "partes": [
+    "Crânio",
+    "Cinzas"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Constituição",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Criaturas Fúngicas",
+   "partes": [
+    "Esporos"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Planta"
+  },
+  {
+   "nome": "Demônios",
+   "partes": [
+    "Icor",
+    "Coração"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Carisma, Força",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Devorador De Intelecto",
+   "partes": [
+    "Cérebro",
+    "Sangue"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Inteligência",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Diabo",
+   "partes": [
+    "Icor",
+    "Coração"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Carisma, Inteligência",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Dinossauros",
+   "partes": [
+    "Presas",
+    "Estomago",
+    "Osso"
+   ],
+   "elemento": "Nenhuma",
+   "atributo": "Força",
+   "especie": "Animal"
+  },
+  {
+   "nome": "Dracoliche",
+   "partes": [
+    "Garras",
+    "Pó",
+    "Osso"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Inteligência",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Dragão",
+   "partes": [
+    "Chifres",
+    "Garras",
+    "Pele",
+    "Escamas",
+    "Glândula",
+    "Esôfago",
+    "Osso"
+   ],
+   "elemento": "Depende",
+   "atributo": "Carisma",
+   "especie": "Dragão"
+  },
+  {
+   "nome": "Dragão (Sombras)",
+   "partes": [
+    "Chifres",
+    "Garras",
+    "Fumaça",
+    "Osso"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Sabedoria",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Dragão Feérico",
+   "partes": [
+    "Crânio",
+    "Glândula",
+    "Esôfago"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Sabedoria",
+   "especie": "Dragão"
+  },
+  {
+   "nome": "Dragão Tartaruga",
+   "partes": [
+    "Glândula",
+    "Escamas",
+    "Estomago",
+    "Osso"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Força",
+   "especie": "Dragão"
+  },
+  {
+   "nome": "Dríade",
+   "partes": [
+    "Casca",
+    "Matéria De Planta"
+   ],
+   "elemento": "Energia",
+   "atributo": "Carisma",
+   "especie": "Feérico"
+  },
+  {
+   "nome": "Drider",
+   "partes": [
+    "Pinça",
+    "Glândula"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Destreza",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Duende",
+   "partes": [
+    "Asas"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Feérico"
+  },
+  {
+   "nome": "Duplo",
+   "partes": [
+    "Cérebro",
+    "Glândula"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Carisma",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Elementais",
+   "partes": [
+    "Essência Elemental"
+   ],
+   "elemento": "Fogo/Gelo/Veneno/Eletricidade/Trovejante",
+   "atributo": "Sabedoria",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Elfo",
+   "partes": [
+    "Orelhas"
+   ],
+   "elemento": "Nenhuma",
+   "atributo": "Sabedoria",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Empíreo",
+   "partes": [
+    "Coração",
+    "Sangue",
+    "Osso"
+   ],
+   "elemento": "Radiante (Necrótico Se Corrompido)",
+   "atributo": "Constituição, Força",
+   "especie": "Celestial (Corruptor Se Corrompido)"
+  },
+  {
+   "nome": "Enlaçador",
+   "partes": [
+    "Tentáculos",
+    "Olho Central",
+    "Dentes"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Sabedoria",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Esfinge",
+   "partes": [
+    "Coração",
+    "Garras",
+    "Asas",
+    "Cérebro"
+   ],
+   "elemento": "Energia",
+   "atributo": "Constituição, Carisma",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Espectro",
+   "partes": [
+    "Ectoplasma"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Destreza",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Espectro",
+   "partes": [
+    "Fumaça"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Destreza",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Esqueletos",
+   "partes": [
+    "Crânio"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Destreza",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Estranheza Aquática",
+   "partes": [
+    "Restos Elementais"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Ettercap",
+   "partes": [
+    "Pinças",
+    "Glândula"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Ettin",
+   "partes": [
+    "Presa",
+    "Olho"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Gigante"
+  },
+  {
+   "nome": "Fantasma",
+   "partes": [
+    "Ectoplasma"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Carisma",
+   "especie": "Morto Vivo"
+  },
+  {
+   "nome": "Flumph",
+   "partes": [
+    "Cérebro",
+    "Tentáculo",
+    "Glândula"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Inteligência",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Fogo-Fátuo",
+   "partes": [
+    "Fumaça"
+   ],
+   "elemento": "Eletricidade",
+   "atributo": "Destreza",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Fole Balbuciante",
+   "partes": [
+    "Icor"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Sabedoria",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Fomorio",
+   "partes": [
+    "Olhos",
+    "Sangue"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Sabedoria",
+   "especie": "Gigante"
+  },
+  {
+   "nome": "Galeb Duhr",
+   "partes": [
+    "Poeira",
+    "Essência Elemental"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Gárgula",
+   "partes": [
+    "Poeira",
+    "Chifre"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Constituição",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Geleia",
+   "partes": [
+    "Icor"
+   ],
+   "elemento": "Acido",
+   "atributo": "Constituição",
+   "especie": "Geleia"
+  },
+  {
+   "nome": "Gênios (Dao,Djinni, Efreeti, Marid)",
+   "partes": [
+    "Restos Elementais",
+    "Arma"
+   ],
+   "elemento": "Veneno, Trovejante, Fogo, Acido",
+   "atributo": "Força, Carisma",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Gigantes (Nuvem, Fogo, Gelo, Colina, Pedra, Tempestade)",
+   "partes": [
+    "Coração",
+    "Pedra Rúnica"
+   ],
+   "elemento": "Trovejante, Fogo, Gelo, Nenhum, Veneno, Eletricidade",
+   "atributo": "Inteligência",
+   "especie": "Gigante X"
+  },
+  {
+   "nome": "Gith",
+   "partes": [
+    "Orelhas"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Inteligência",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Goblins",
+   "partes": [
+    "Orelhas"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Golens",
+   "partes": [
+    "Pedra Rúnica",
+    "Arma",
+    "Poeira"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Inteligência",
+   "especie": "Construto"
+  },
+  {
+   "nome": "Gorgon",
+   "partes": [
+    "Chifres",
+    "Sangue",
+    "Metal"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Grell",
+   "partes": [
+    "Cérebro",
+    "Tentáculo",
+    "Icor"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Grifo",
+   "partes": [
+    "Penas",
+    "Garras"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Guardião Do Escudo",
+   "partes": [
+    "Pedra Rúnica",
+    "Metal",
+    "Casca",
+    "Elmo"
+   ],
+   "elemento": "Energia",
+   "atributo": "Constituição",
+   "especie": "Construto"
+  },
+  {
+   "nome": "Harpia",
+   "partes": [
+    "Penas"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Carisma",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Hidra",
+   "partes": [
+    "Crânios",
+    "Presas"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Hipogrifo",
+   "partes": [
+    "Penas",
+    "Casco"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Horror De Elmo",
+   "partes": [
+    "Elmo"
+   ],
+   "elemento": "Energia",
+   "atributo": "Força",
+   "especie": "Construto"
+  },
+  {
+   "nome": "Mimica",
+   "partes": [
+    "Icor",
+    "Pele",
+    "Estomago",
+    "Sangue"
+   ],
+   "elemento": "Acido",
+   "atributo": "Carisma",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Monstro Da Ferrugem",
+   "partes": [
+    "Antena",
+    "Estomago"
+   ],
+   "elemento": "Acido",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Monte Cambaleante",
+   "partes": [
+    "Matéria De Planta"
+   ],
+   "elemento": "Eletricidade",
+   "atributo": "Constituição",
+   "especie": "Planta"
+  },
+  {
+   "nome": "Múmia",
+   "partes": [
+    "Cérebro",
+    "Poeira"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Sabedoria",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Naga",
+   "partes": [
+    "Crânio",
+    "Cérebro"
+   ],
+   "elemento": "Energia",
+   "atributo": "Carisma",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Notico",
+   "partes": [
+    "Olho",
+    "Icor"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Constituição",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Observador",
+   "partes": [
+    "Olho Central",
+    "Crânio",
+    "Pele"
+   ],
+   "elemento": "Energia",
+   "atributo": "Inteligência",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Oni",
+   "partes": [
+    "Coração",
+    "Orelha"
+   ],
+   "elemento": "Energia",
+   "atributo": "Constituição",
+   "especie": "Gigante"
+  },
+  {
+   "nome": "Pantera Deslocadora",
+   "partes": [
+    "Tentáculos",
+    "Pele",
+    "Sangue",
+    "Olhos"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Inteligência",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Pégaso",
+   "partes": [
+    "Penas",
+    "Casco"
+   ],
+   "elemento": "Radiante",
+   "atributo": "Destreza",
+   "especie": "Celestial"
+  },
+  {
+   "nome": "Peryton",
+   "partes": [
+    "Penas",
+    "Chifres",
+    "Pele"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Pesadelo",
+   "partes": [
+    "Cascos",
+    "Cinzas"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Força",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Pixie",
+   "partes": [
+    "Asas",
+    "Pó"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Feérico"
+  },
+  {
+   "nome": "Povo Do Mar",
+   "partes": [
+    "Barbatanas",
+    "Guelras"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Destreza",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Povo-Lagarto",
+   "partes": [
+    "Pele",
+    "Esôfago"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Praga",
+   "partes": [
+    "Matéria De Planta"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Planta"
+  },
+  {
+   "nome": "Quimera",
+   "partes": [
+    "Chifres",
+    "Asas"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Rakshasa",
+   "partes": [
+    "Coração",
+    "Olho",
+    "Língua",
+    "Icor"
+   ],
+   "elemento": "Energia",
+   "atributo": "Carisma, Inteligência",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Rastejador De Carniça",
+   "partes": [
+    "Tentáculos",
+    "Cérebro",
+    "Icor"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Constituição",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Remorhaz",
+   "partes": [
+    "Dentes",
+    "Icor",
+    "Quitina"
+   ],
+   "elemento": "Acido, Fogo",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Revenã",
+   "partes": [
+    "Coração",
+    "Orelha"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Carisma",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Roca",
+   "partes": [
+    "Penas",
+    "Garras",
+    "Asas"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Sahuaguin",
+   "partes": [
+    "Guelras",
+    "Barbatanas"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Salamandra",
+   "partes": [
+    "Restos Elementais",
+    "Pele"
+   ],
+   "elemento": "Fogo",
+   "atributo": "Força",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Semiliche",
+   "partes": [
+    "Pó"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Sabedoria",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Serpe",
+   "partes": [
+    "Ferrão",
+    "Pele",
+    "Sangue"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Slaadi",
+   "partes": [
+    "Garras",
+    "Icor",
+    "Língua"
+   ],
+   "elemento": "Energia, Veneno",
+   "atributo": "Força, Constituição",
+   "especie": "Aberração"
+  },
+  {
+   "nome": "Sombra",
+   "partes": [
+    "Fumaça"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Destreza",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Súcubo/Incubo",
+   "partes": [
+    "Coração",
+    "Língua",
+    "Sangue",
+    "Cérebro"
+   ],
+   "elemento": "Psíquico",
+   "atributo": "Carisma",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Tarrasque",
+   "partes": [
+    "Garras",
+    "Carapaça",
+    "Estomago",
+    "Sangue",
+    "Osso",
+    "Chifre"
+   ],
+   "elemento": "Acido",
+   "atributo": "Força, Constituição",
+   "especie": "Monstruosidade (Titã)"
+  },
+  {
+   "nome": "Thri-Kreen",
+   "partes": [
+    "Mandíbula",
+    "Antena"
+   ],
+   "elemento": "Veneno",
+   "atributo": "Destreza",
+   "especie": "Humanoide"
+  },
+  {
+   "nome": "Treante",
+   "partes": [
+    "Casca",
+    "Matéria De Planta"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Planta"
+  },
+  {
+   "nome": "Troll",
+   "partes": [
+    "Garras",
+    "Estomago",
+    "Icor",
+    "Cérebro"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Constituição",
+   "especie": "Gigante"
+  },
+  {
+   "nome": "Unicórnio",
+   "partes": [
+    "Chifre",
+    "Casco"
+   ],
+   "elemento": "Radiante",
+   "atributo": "Constituição, Sabedoria",
+   "especie": "Celestial"
+  },
+  {
+   "nome": "Urso-Coruja",
+   "partes": [
+    "Garras",
+    "Pele",
+    "Osso",
+    "Icor"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Vampiro",
+   "partes": [
+    "Cinzas",
+    "Sangue",
+    "Icor",
+    "Osso",
+    "Presas"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Carisma, Destreza",
+   "especie": "Morto-Vivo"
+  },
+  {
+   "nome": "Verme Púrpura",
+   "partes": [
+    "Presas",
+    "Carapaça",
+    "Icor",
+    "Estomago"
+   ],
+   "elemento": "Acido, Veneno",
+   "atributo": "Força",
+   "especie": "Monstruosidade X"
+  },
+  {
+   "nome": "Xorn",
+   "partes": [
+    "Pele"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Constituição, Destreza",
+   "especie": "Elemental"
+  },
+  {
+   "nome": "Yeti",
+   "partes": [
+    "Pele",
+    "Dente",
+    "Garra",
+    "Chifre"
+   ],
+   "elemento": "Gelo",
+   "atributo": "Destreza, Constituição, Força",
+   "especie": "Monstruosidade"
+  },
+  {
+   "nome": "Yuan-Ti",
+   "partes": [
+    "Língua",
+    "Sangue"
+   ],
+   "elemento": "Energia, Veneno",
+   "atributo": "Destreza",
+   "especie": "Humanoide (Ou Monstruosidade)"
+  },
+  {
+   "nome": "Yugoloth",
+   "partes": [
+    "Icor",
+    "Cérebro"
+   ],
+   "elemento": "Nenhum",
+   "atributo": "Carisma",
+   "especie": "Corruptor"
+  },
+  {
+   "nome": "Zumbi",
+   "partes": [
+    "Cérebro"
+   ],
+   "elemento": "Necrótico",
+   "atributo": "Constituição",
+   "especie": "Morto-Vivo"
+  }
+ ],
+ "partes": [
+  {
+   "partes": [
+    "Asas"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Comida",
+    "Roupa",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Barbatana",
+    "Guelras"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Roupa",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Cérebro"
+   ],
+   "dificuldade": "Difícil",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Chifres"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Arma",
+    "Foco Mágico",
+    "Joia",
+    "Armadura"
+   ]
+  },
+  {
+   "partes": [
+    "Coração"
+   ],
+   "dificuldade": "Difícil",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Arma",
+    "Armadura"
+   ]
+  },
+  {
+   "partes": [
+    "Crânio"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Arma",
+    "Foco Mágico",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Ectoplasma"
+   ],
+   "dificuldade": "Difícil",
+   "tipos": [
+    "Poção",
+    "Arma",
+    "Foco Mágico",
+    "Joia",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Esôfago",
+    "Glândula",
+    "Estomago"
+   ],
+   "dificuldade": "Difícil",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Esporos"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Essência Elemental"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Poção",
+    "Foco Mágico",
+    "Joia",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Garras",
+    "Casco",
+    "Osso"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Arma",
+    "Joia",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Icor"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Poção",
+    "Armadura",
+    "Roupa",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Língua"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Mandíbula"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Arma",
+    "Foco Mágico",
+    "Joia"
+   ]
+  },
+  {
+   "partes": [
+    "Matéria De Planta",
+    "Casca"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Foco Mágico",
+    "Arma",
+    "Roupa",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Olho",
+    "Olho Central"
+   ],
+   "dificuldade": "Difícil",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Foco Mágico",
+    "Joia",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Orelha",
+    "Antena"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Joia"
+   ]
+  },
+  {
+   "partes": [
+    "Pedra Rúnica",
+    "Elmo",
+    "Metal",
+    "Arma"
+   ],
+   "dificuldade": "Difícil",
+   "tipos": [
+    "Arma",
+    "Foco Mágico",
+    "Armadura",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Pele",
+    "Escamas",
+    "Quitina",
+    "Carapaça"
+   ],
+   "dificuldade": "Intermediário",
+   "tipos": [
+    "Joia",
+    "Armadura",
+    "Roupa",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Pena"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Foco Mágico",
+    "Joia",
+    "Roupa"
+   ]
+  },
+  {
+   "partes": [
+    "Pinça",
+    "Ferrão"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Poção",
+    "Arma",
+    "Foco Mágico"
+   ]
+  },
+  {
+   "partes": [
+    "Pó",
+    "Fumaça",
+    "Poeira",
+    "Cinzas"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Poção",
+    "Foco Mágico",
+    "Joia"
+   ]
+  },
+  {
+   "partes": [
+    "Presas",
+    "Dente"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Arma",
+    "Joia",
+    "Utilitário"
+   ]
+  },
+  {
+   "partes": [
+    "Tentáculos",
+    "Sangue"
+   ],
+   "dificuldade": "Fácil",
+   "tipos": [
+    "Poção",
+    "Comida",
+    "Arma",
+    "Armadura"
+   ]
+  }
+ ]
+}
